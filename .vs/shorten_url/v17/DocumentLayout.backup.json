@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RNDM\\AppData\\Local\\Temp\\sm5ngahk..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|c:\\users\\rndm\\desktop\\practicas\\shorten_url\\shorten_url\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|solutionrelative:shorten_url\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|c:\\users\\rndm\\desktop\\practicas\\shorten_url\\shorten_url\\dbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|solutionrelative:shorten_url\\dbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|c:\\users\\rndm\\desktop\\practicas\\shorten_url\\shorten_url\\entities\\shortenedurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|solutionrelative:shorten_url\\entities\\shortenedurl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|c:\\users\\rndm\\desktop\\practicas\\shorten_url\\shorten_url\\models\\shortenurlrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|solutionrelative:shorten_url\\models\\shortenurlrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|c:\\users\\rndm\\desktop\\practicas\\shorten_url\\shorten_url\\services\\urlshorteningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AF078D2-C369-4CCF-8360-633180B6FEA8}|shorten_url\\shorten_url.csproj|solutionrelative:shorten_url\\services\\urlshorteningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RNDM\\AppData\\Local\\Temp\\sm5ngahk..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 254,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\Program.cs",
+              "RelativeDocumentMoniker": "shorten_url\\Program.cs",
+              "ToolTip": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\Program.cs",
+              "RelativeToolTip": "shorten_url\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T23:55:20.893Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SQLQuery3.sql ",
+              "DocumentMoniker": "C:\\Users\\RNDM\\AppData\\Local\\Temp\\sm5ngahk..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\sm5ngahk..sql",
+              "ToolTip": "SQLQuery3.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-16T04:11:12.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\DBContext\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "shorten_url\\DBContext\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\DBContext\\AppDBContext.cs",
+              "RelativeToolTip": "shorten_url\\DBContext\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T01:18:35.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShortenedUrl.cs",
+              "DocumentMoniker": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\Entities\\ShortenedUrl.cs",
+              "RelativeDocumentMoniker": "shorten_url\\Entities\\ShortenedUrl.cs",
+              "ToolTip": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\Entities\\ShortenedUrl.cs",
+              "RelativeToolTip": "shorten_url\\Entities\\ShortenedUrl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T01:18:18.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShortenUrlRequest.cs",
+              "DocumentMoniker": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\Models\\ShortenUrlRequest.cs",
+              "RelativeDocumentMoniker": "shorten_url\\Models\\ShortenUrlRequest.cs",
+              "ToolTip": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\Models\\ShortenUrlRequest.cs",
+              "RelativeToolTip": "shorten_url\\Models\\ShortenUrlRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T22:14:13.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UrlShorteningService.cs",
+              "DocumentMoniker": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\Services\\UrlShorteningService.cs",
+              "RelativeDocumentMoniker": "shorten_url\\Services\\UrlShorteningService.cs",
+              "ToolTip": "C:\\Users\\RNDM\\Desktop\\practicas\\shorten_url\\shorten_url\\Services\\UrlShorteningService.cs",
+              "RelativeToolTip": "shorten_url\\Services\\UrlShorteningService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wCQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:30:53.741Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
