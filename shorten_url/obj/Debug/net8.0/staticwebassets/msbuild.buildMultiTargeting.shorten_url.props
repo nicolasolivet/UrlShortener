@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\shorten_url.props" />
-</Project>
