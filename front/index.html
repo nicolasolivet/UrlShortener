@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="styles.css">
+    <title>Url_Shortener</title>
+</head>
+<body>
+    
+    <main>
+        <div class="title">
+            <h1>URL SHORTENER</h1>  
+            <h3>Shorten and share links quickly and easily!</h3>
+        </div>
+        
+        <form id="urlForm">
+            <div class="url-container">
+            <input type="url" placeholder="Insert URL..." id="url" class="url" required>
+            <button type="submit" class="btn">Shorten me!</button>
+            </div>
+        </form>
+        
+        <div class="result-container">
+            <div class="result">⬇⬇⬇Your shortened url⬇⬇⬇
+                <p id="shortUrl" class="shortUrl">estaeslaurlcortanotancorta</p>  
+                <p id="message" class="message">URL copied to clipboard!</p>
+            </div>
+        </div>
+
+        <!-- <button id="test">Hola</button> -->
+    </main>
+    
+
+    <script src="main.js"></script>
+</body>
+</html>

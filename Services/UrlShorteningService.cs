@@ -1,6 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using shorten_url.DBContext;
 using shorten_url.Entities;
+using shorten_url.Models;
 
 namespace shorten_url.Services
 {
@@ -52,29 +53,33 @@ namespace shorten_url.Services
                 LongUrl = longUrl,
                 Code = code,
 
-                //importante
+                // IMPORTANTE //
                 //ShortUrl = $"{httpContext.Request.Scheme}://{httpContext.Request.Host}/api/{code}"
-                ShortUrl = $"{scheme}://{host}/api/{code}",
+                ShortUrl = $"{scheme}://{host}/api/v1/get/{code}",
                 CreatedOnUtc = DateTime.UtcNow
             };
+
+            //var response = new ShortUrlResponse;
+            //response.LongUrl = 
+            //response.ShortUrl = 
 
             _context.ShortenedUrls.Add(shortenedUrl);
             await _context.SaveChangesAsync();
 
             return shortenedUrl.ShortUrl;
+
         }
 
         public async Task<string> GetLongUrl(string code)
         {
             var shortenedUrl = await _context.ShortenedUrls.FirstOrDefaultAsync(s => s.Code == code);
+
             return shortenedUrl.LongUrl;
-
-            //var longUrl = await shorteningService.GetLongUrl(code);
-            //if (longUrl == null)
-            //    return Results.NotFound("The short URL does not exist.");
-
-            //// status code:302
-            //return Results.Redirect(longUrl, permanent: false, preserveMethod: true);
         }
+
+        //public async Task<IEnumerable> GetAllUrls()
+        //{
+        //    var urls = _context.ShortenedUrls.Select(u => new ShortUrlResponse)
+        //}
     }
 }

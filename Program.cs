@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Http.HttpResults;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using shorten_url.DBContext;
 using shorten_url.Entities;
@@ -13,9 +14,11 @@ namespace shorten_url
     {
         public static void Main(string[] args)
         {
+            string policy = "MyPolicy";
+
             var builder = WebApplication.CreateBuilder(args);
+            
             builder.Services.AddControllers();
-            // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
             
@@ -23,8 +26,20 @@ namespace shorten_url
             builder.Services.AddDbContext<AppDBContext>(opts => opts.UseSqlite(builder.Configuration.GetConnectionString("cadena")));
             /// service scope   
             builder.Services.AddScoped<UrlShorteningService>();
+            
+            /// CORS
+            builder.Services.AddCors(opts =>
+            {
+                opts.AddPolicy(name: policy, build =>
+                {
+                    build.SetIsOriginAllowed(origin => new Uri(origin).Host == "localhost").AllowAnyHeader().AllowAnyMethod();
+                });
+            });
 
             var app = builder.Build();
+
+            /// apply CORS
+            app.UseCors(policy);
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
@@ -34,51 +49,44 @@ namespace shorten_url
             }
             app.ApplyMigrations();
 
-            app.MapPost("api/shorten", async (
-                ShortenUrlRequest request, //la url que ingresada por el cliente
-                UrlShorteningService shorteningService, //logica 
-                //AppDBContext dbContext,
-                HttpContext httpContext) => //httpcontext damos la forma a nuestra uri
-            {
-                // validamos que es un uri apropiada
-                if (!Uri.TryCreate(request.Url, UriKind.Absolute, out _))
-                { 
-                    return Results.BadRequest("The specified URL is invalid");
-                }
+            //app.MapPost("api/v1/shorten", async (
+            //    [FromBody] ShortenUrlRequest request, //la url que ingresada por el cliente
+            //    UrlShorteningService shorteningService, //logica 
+            //    HttpContext httpContext) => //httpcontext damos la forma a nuestra uri
+            //{
+            //    // validamos que es un uri apropiada
+            //    if (!Uri.TryCreate(request.Url, UriKind.Absolute, out _))
+            //    { 
+            //        return Results.BadRequest("The specified URL is invalid");
+            //    }
 
-                var result = await shorteningService.GetOrCreateShortUrl(request.Url, "http", "localhost:5199");
-                return Results.Ok(result);
-                //var code = await shorteningService.GenerateUniqueCode();
-                
-                //var longUrl = await shorteningService.CheckLongUrlExist(request.Url);
-                
-                //var shortenedUrl = new ShortenedUrl
-                //{
-                //    LongUrl = request.Url,
-                //    Code = code,
+            //    var result = await shorteningService.GetOrCreateShortUrl(request.Url, "http", "localhost:5199");
+            //    return Results.Ok(result);
+            //});
 
-                //    //importante
-                //    ShortUrl = $"{httpContext.Request.Scheme}://{httpContext.Request.Host}/api/{code}",
-                //    CreatedOnUtc = DateTime.Now
-                //};
+            //app.MapGet("api/v1/get/{code}", async (string code, UrlShorteningService service) =>
+            //{
+            //    var shortenedUrl = await service.GetLongUrl(code);
 
-                //dbContext.ShortenedUrls.Add(shortenedUrl);
-                //await dbContext.SaveChangesAsync();
+            //    if (shortenedUrl == null)
+            //        return Results.NotFound("The short URL does not exist.");
 
-                //return Results.Ok(shortenedUrl.ShortUrl);
-            });
+            //    return Results.Redirect(shortenedUrl);
 
-            app.MapGet("api/{code}", async (string code, UrlShorteningService service) =>
-            {
-                var shortenedUrl = await service.GetLongUrl(code);
+            //    //// status code:302
+            //    //return Results.Redirect(longUrl, permanent: false, preserveMethod: true);
+            //});
 
-                if (shortenedUrl == null)
-                    return Results.NotFound("The short URL does not exist.");
+            //app.MapGet("api/v1/getUrls", async (AppDBContext context) =>
+            //{
+            //    return await context.ShortenedUrls.Select(s => new ShortUrlResponse
+            //    {
+            //        LongUrl = s.LongUrl,
+            //        ShortUrl = s.ShortUrl
+            //    }).ToListAsync();
+            //});
 
-                return Results.Redirect(shortenedUrl);
-            });
-
-            //app.MapControllers();
+            app.MapControllers();
             //app.UseAuthorization();
             app.UseHttpsRedirection();
 

@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --ff: 'Saira', sans-serif;
+    --clr-pri: #008585;
+    --clr-sec: #e5c185;
+    --clr-ter: #ea7337;
+    --clr-cua: #ebcd99;
+    /* #bd663a */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Saira', sans-serif;
+    font-weight: 500;
+}
+
+body {
+    font-family: var(--ff);
+    background-color: var(--clr-sec);
+    margin-top: 10rem;
+}
+
+h1{
+    font-weight: 800;
+    color: var(--clr-pri);
+    font-size: 3rem;
+}
+
+h3{
+    font-weight: 500;
+    color: var(--clr-pri);
+    font-size: 1.6rem;
+}
+
+.title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.url-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    max-width: auto;
+    gap: 2rem;
+}
+
+.url{
+    font-size: 1.5rem;
+    line-height: 33px;
+    border: solid .2rem var(--clr-pri);
+    border-radius: 0.5rem;
+}
+
+.btn {
+    color: var(--clr-ter);
+    background-color: var(--clr-sec);
+    border-radius: .5rem;
+    border: .3rem solid #01b5b5;
+    cursor: pointer;
+    font-size: 1.4rem;
+    height: 36px;
+    line-height: 27px;
+    min-width: 54px;
+    padding: 0 16px;
+    text-align: center;
+}
+
+.btn:hover  {
+    border: .2rem solid var(--clr-pri);
+    box-shadow: rgba(0, 0, 0, .1) 0px 8px 5px;
+    transform: translateY(-1px);
+    transition: all 0.3s;
+}
+
+.result-container{
+    display: none;
+    /* create a class in js that handle this */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    width: 100%;
+    gap: 2rem;
+    
+}
+
+.result{
+    font-size: 1.7rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+    color: var(--clr-pri);
+    background-color:#ebcd99;
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+
+.shortUrl{
+    font-size: 2.5rem;
+    border-radius: 1rem;
+    /* border: solid 3px var(--clr-ter); */
+    cursor: pointer;
+    padding: .1rem 1.5rem;
+    margin-top: 1rem;
+    color:var(--clr-ter);
+    background-color: var(--clr-cua);
+    filter: brightness(100%);
+    /* Definimos la transición en el estado base */
+    /* Propiedad | Duración | Curva de tiempo */
+    transition: transform .5s ease-out;
+}
+
+.shortUrl:hover{
+    /* background-image: radial-gradient(red, transparent); */
+    transform: scale(0.95);
+    filter: brightness(105%);
+    /* box-shadow: 0 10px 20px rgba(0,0,0,0.2); */
+}
+
+.message{
+    display: NONE;
+    /* display: none (que no permite animaciones) */
+    /* opacity: 0; */
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+    color: #4CAF50;
+    font-weight: 700;
+}
+
+.message.show{
+    /* opacity: 1; */
+    display: block;
+    transition: opacity 0.5s ease;
+}
+
+
+
+
+
